@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Be The Best — каталог тестов</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header__row">
+    <a class="logo" href="index.html">Be The Best</a>
+    <form class="search" action="catalog.html" method="get">
+      <input name="q" placeholder="Поиск тестов...">
+      <button type="submit">Найти</button>
+    </form>
+<nav class="nav">
+  <a href="catalog.html">Тесты</a>
+  <a href="rating.html">Рейтинги</a>
+  <a href="index.html#about">О проекте</a>
+  <button class="theme-toggle" id="themeToggle" type="button">Тема</button>
+  <span id="authSlot"></span>
+</nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1 style="margin:0 0 8px 0">Каталог тестов</h1>
+
+  <form class="filters" id="catalogFilters">
+    <input id="f_q" type="search" placeholder="Поиск...">
+    <select id="f_category"></select>
+    <select id="f_difficulty">
+      <option value="">Любая сложность</option>
+      <option value="easy">Лёгкий</option>
+      <option value="medium">Средний</option>
+      <option value="hard">Сложный</option>
+    </select>
+    <select id="f_sort">
+      <option value="popular">Популярные</option>
+      <option value="new">Новые</option>
+    </select>
+    <span class="spacer"></span>
+    <button class="btn" type="submit">Применить</button>
+  </form>
+
+  <section class="grid" id="catalogGrid"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <!-- Левый блок: логотип + описание + контакты -->
+    <div class="site-footer__brand">
+      <a class="site-footer__logo" href="index.html">Be The Best</a>
+      <p class="site-footer__text">
+        Тысячи тестов и викторин, чтобы приятно провести время, узнать о себе что‑то новое
+        и сравнить результаты с другими участниками.
+      </p>
+
+      <div class="site-footer__contacts">
+        <div>
+          <div class="site-footer__label">По всем вопросам:</div>
+          <a class="site-footer__link" href="mailto:support@bethebest.ru">support@bethebest.ru</a>
+        </div>
+      </div>
+
+      <div class="site-footer__label" style="margin-top:12px">Мы в соцсетях:</div>
+      <div class="site-footer__social">
+        <a class="soc" href="#" aria-label="Telegram">tg</a>
+        <a class="soc" href="#" aria-label="VK">vk</a>
+        <a class="soc" href="#" aria-label="YouTube">yt</a>
+      </div>
+    </div>
+
+    <div class="site-footer__col">
+      <div class="site-footer__coltitle">Тесты</div>
+      <a href="catalog.html">Интересные</a>
+      <a href="catalog.html">Новые</a>
+      <a href="catalog.html">Лучшие</a>
+    </div>
+
+    <div class="site-footer__col">
+      <div class="site-footer__coltitle">Рейтинги</div>
+      <a href="rating.html">Пользователей</a>
+      <a href="rating.html">За всё время</a>
+      <a href="rating.html">За месяц</a>
+    </div>
+
+    <div class="site-footer__col">
+      <div class="site-footer__coltitle">Профиль</div>
+      <a href="profile.html">Личный кабинет</a>
+      <a href="profile-history.html">История</a>
+      <a href="profile-rating.html">Мой рейтинг</a>
+    </div>
+
+    <div class="site-footer__col">
+      <div class="site-footer__coltitle">О проекте</div>
+      <a href="index.html#about">История и цель</a>
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">Правила</a>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

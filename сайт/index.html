@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Be The Best — главная</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header__row">
+    <a class="logo" href="index.html">Be The Best</a>
+
+    <form class="search" action="catalog.html" method="get">
+      <input name="q" placeholder="Поиск тестов...">
+      <button type="submit">Найти</button>
+    </form>
+
+<nav class="nav">
+  <a href="catalog.html">Тесты</a>
+  <a href="rating.html">Рейтинги</a>
+  <a href="index.html#about">О проекте</a>
+  <button class="theme-toggle" id="themeToggle" type="button">Тема</button>
+  <span id="authSlot"></span>
+</nav>
+  </div>
+</header>
+<!-- BANNERS (day/night) -->
+<section class="promo-wrap" style="margin-top:12px">
+
+  <!-- Day banner -->
+  <article class="promo promo--day">
+    <div class="promo__media">
+      <img src="img/дневной1.png" alt="Дневной баннер Be The Best">
+    </div>
+
+    <div class="promo__content">
+      <h2 class="promo__title">
+        Прокачай знания днём вместе с <span class="promo__accent">Be The Best</span>
+      </h2>
+      <p class="promo__text">
+        Быстрые тесты по темам, понятный разбор и результаты, которые сохраняются в личном кабинете.
+        Идеально на 3–5 минут.
+      </p>
+
+      <div class="promo__actions">
+        <a class="promo__btn promo__btn--primary" href="catalog.html">Выбрать тест</a>
+        <a class="promo__btn promo__btn--secondary" href="rating.html">Смотреть рейтинги</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- Night banner -->
+  <article class="promo promo--night">
+    <div class="promo__media">
+      <img src="img/ночной1.png" alt="Ночной баннер Be The Best">
+    </div>
+
+    <div class="promo__content">
+      <h2 class="promo__title">
+        Ночной режим: спокойный фокус с <span class="promo__accent">Be The Best</span>
+      </h2>
+      <p class="promo__text">
+        Мягкие цвета, меньше яркости — проходи тесты вечером комфортно и не уставай.
+        Сохраняй прогресс и сравнивай себя в рейтинге.
+      </p>
+
+      <div class="promo__actions">
+        <a class="promo__btn promo__btn--primary" href="catalog.html">Начать сейчас</a>
+        <a class="promo__btn promo__btn--secondary" href="profile.html">Личный кабинет</a>
+      </div>
+    </div>
+  </article>
+
+</section>
+<main class="container">
+  <section class="hero">
+    <h1>Онлайн‑тесты и викторины</h1>
+    <p>Проходи тесты, получай разбор ответов и поднимайся в рейтинге.</p>
+    <div class="actions">
+      <a class="btn" href="catalog.html">Перейти в каталог</a>
+      <a class="btn btn--ghost" href="register.html">Создать аккаунт</a>
+    </div>
+  </section>
+<section id="about" class="card" style="margin-top:12px">
+  <h2 style="margin:0 0 10px 0">О проекте</h2>
+
+  <div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+    <div class="card" style="box-shadow:none">
+      <h3 style="margin:0 0 6px 0">История</h3>
+      <p class="muted" style="margin:0">
+        Be The Best появился как простой сервис для онлайн‑тестирования: короткие викторины по разным темам,
+        быстрый результат и понятный разбор ошибок. Со временем добавились категории, фильтры и рейтинги —
+        чтобы учиться было интереснее и регулярнее.
+      </p>
+    </div>
+
+    <div class="card" style="box-shadow:none">
+      <h3 style="margin:0 0 6px 0">Цель</h3>
+      <p class="muted" style="margin:0">
+        Сделать удобный и привлекательный сервис для самообразования и досуга, а также стимулировать
+        пользователей к соревнованию через рейтинги и достижения. Один тест — один шаг к лучшей версии себя.
+      </p>
+    </div>
+  </div>
+
+  <div class="actions" style="margin-top:12px">
+    <a class="btn" href="catalog.html">Перейти к тестам</a>
+    <a class="btn btn--ghost" href="rating.html">Смотреть рейтинги</a>
+  </div>
+</section>
+  <h2 class="section-title">Категории</h2>
+  <section class="grid" id="categoriesGrid"></section>
+
+  <h2 class="section-title">Популярные тесты</h2>
+  <section class="grid" id="popularGrid"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+
+    <!-- Левый блок: логотип + описание + контакты -->
+    <div class="site-footer__brand">
+      <a class="site-footer__logo" href="index.html">Be The Best</a>
+      <p class="site-footer__text">
+        Тысячи тестов и викторин, чтобы приятно провести время, узнать о себе что‑то новое
+        и сравнить результаты с другими участниками.
+      </p>
+
+      <div class="site-footer__contacts">
+        <div>
+          <div class="site-footer__label">По всем вопросам:</div>
+          <a class="site-footer__link" href="mailto:support@bethebest.ru">support@bethebest.ru</a>
+        </div>
+      </div>
+
+      <div class="site-footer__label" style="margin-top:12px">Мы в соцсетях:</div>
+      <div class="site-footer__social">
+        <a class="soc" href="#" aria-label="Telegram">tg</a>
+        <a class="soc" href="#" aria-label="VK">vk</a>
+        <a class="soc" href="#" aria-label="YouTube">yt</a>
+      </div>
+    </div>
+
+    <div class="site-footer__col">
+      <div class="site-footer__coltitle">Тесты</div>
+      <a href="catalog.html">Интересные</a>
+      <a href="catalog.html">Новые</a>
+      <a href="catalog.html">Лучшие</a>
+    </div>
+
+    <div class="site-footer__col">
+      <div class="site-footer__coltitle">Рейтинги</div>
+      <a href="rating.html">Пользователей</a>
+      <a href="rating.html">За всё время</a>
+      <a href="rating.html">За месяц</a>
+    </div>
+
+    <div class="site-footer__col">
+      <div class="site-footer__coltitle">Профиль</div>
+      <a href="profile.html">Личный кабинет</a>
+      <a href="profile-history.html">История</a>
+      <a href="profile-rating.html">Мой рейтинг</a>
+    </div>
+
+    <div class="site-footer__col">
+      <div class="site-footer__coltitle">О проекте</div>
+      <a href="index.html#about">История и цель</a>
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">Правила</a>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
